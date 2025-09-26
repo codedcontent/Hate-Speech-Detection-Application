@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+    <p class="warning">Note: This product is for demonstration purposes and may not be 100% reliable. Please use with discretion and consider potential inaccuracies</p>
+    
+    <div class="container">
+        <h1>Say NO to Hate Speech</h1>
+
+        <form id="nameForm">
+            <label for="name">Is this hate speech?</label>
+
+            <input type="text" id="userText" name="user-text" placeholder="Enter some text to find out">
+
+            <button type="submit">Find Out</button>
+        </form>
+
+        <p id="response"></p>
+
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>

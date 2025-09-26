@@ -1,0 +1,9 @@
+*.vscode
+*.ipynb
+*.pkl
+*.h5
+__pycache__
+dataset
+.venv
+.env
+/dataset
